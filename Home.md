@@ -8,3 +8,4 @@
 * [Links](https://github.com/CringeJPG/Studieteknik/wiki/Links)
 * [Images](https://github.com/CringeJPG/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/CringeJPG/Studieteknik/wiki/Blockquotes)
+* [Lists](https://github.com/CringeJPG/Studieteknik/wiki/Lists)
