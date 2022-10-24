@@ -7,3 +7,4 @@
 * [Headers](https://github.com/CringeJPG/Studieteknik/wiki/Headers)
 * [Links](https://github.com/CringeJPG/Studieteknik/wiki/Links)
 * [Images](https://github.com/CringeJPG/Studieteknik/wiki/Images)
+* [Blockquotes](https://github.com/CringeJPG/Studieteknik/wiki/Blockquotes)
