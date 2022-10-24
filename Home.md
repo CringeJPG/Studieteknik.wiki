@@ -5,3 +5,4 @@
 [Tutorial](https://www.markdowntutorial.com/)
 * [Italics and Bold](https://github.com/CringeJPG/Studieteknik/wiki/Italics-and-Bold)
 * [Headers](https://github.com/CringeJPG/Studieteknik/wiki/Headers)
+* [Links](https://github.com/CringeJPG/Studieteknik/wiki/Links)
