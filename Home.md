@@ -16,3 +16,6 @@
 * Da produktet udvikles til internt brug, passer **_vandfaldsmodellen_** bedst, da der ingen kunde er som bør indrages og det er udviklerne selv, som skal bruge produktet. 
 * Da produktet udvikles til et bredt marked, kan **_agile_** bruges, hvis man bruger testere fra demografien, som skal repræsentere kunderne.
 * Da produktet udvikles til en udvalgt gruppe, og produktet ikke har brug for test a dem, kan **_vandfaldsmodellen_** bruges.
+
+### User story for søgemaskinen for H3 forløb
+* Applikationen startes op, derefter bliver man mødt med valg, disse valg giver forskellige resultater, f.eks. søg på fag, lærer eller elever. Hvis man vælger "fag", vises resultatet. I tilfælde af fag, gives en oversigt med hvilken lærer som er på faget, og hvilke elever er tilmeldt.
