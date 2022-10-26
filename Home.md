@@ -11,3 +11,8 @@
 * [Paragraphs](https://github.com/CringeJPG/Studieteknik/wiki/Paragraphs)
 
 [My board](https://github.com/users/CringeJPG/projects/1/views/1)
+
+### Softwareudviklingsmodel
+* Da produktet udvikles til internt brug, passer **_vandfaldsmodellen_** bedst, da der ingen kunde er som bør indrages og det er udviklerne selv, som skal bruge produktet. 
+* Da produktet udvikles til et bredt marked, kan **_agile_** bruges, hvis man bruger testere fra demografien, som skal repræsentere kunderne.
+* Da produktet udvikles til en udvalgt gruppe, og produktet ikke har brug for test a dem, kan **_vandfaldsmodellen_** bruges.
