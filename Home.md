@@ -20,7 +20,7 @@
 ### User story for søgemaskinen for H3 forløb
 * Applikationen startes op, derefter bliver man mødt med valg, disse valg giver forskellige resultater, f.eks. søg på fag, lærer eller elever. Hvis man vælger "fag", vises resultatet. I tilfælde af fag, gives en oversigt med hvilken lærer som er på faget, og hvilke elever er tilmeldt.
 
-### UML
+### Design
 * [Use case](https://github.com/CringeJPG/Studieteknik/wiki/Use-case)
 * [Wireframe](https://github.com/CringeJPG/Studieteknik/wiki/Wireframe)
 * [Mockup]()
