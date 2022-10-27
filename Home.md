@@ -23,3 +23,4 @@
 ### UML
 * [Use case](https://github.com/CringeJPG/Studieteknik/wiki/Use-case)
 * [Wireframe](https://github.com/CringeJPG/Studieteknik/wiki/Wireframe)
+* [Mockup]()
